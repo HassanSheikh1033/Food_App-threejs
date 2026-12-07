@@ -1,1 +1,0 @@
-throw new Error("Injected startup script removed. Use the repaired package scripts.");
